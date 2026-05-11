@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 980a2440d9942ab2662b055587e53ef204ed6525 Sadikbee2ai <sadik@bee2.ai> 1778499881 +0300	commit (initial): Initial public release
+980a2440d9942ab2662b055587e53ef204ed6525 0c39a9344be916d7fa6de3573113151c60bddf40 sadikbee2ai <sadik@bee2.ai> 1778500854 +0300	commit: refactor: extract text feature utilities
+0c39a9344be916d7fa6de3573113151c60bddf40 03a9c33d2425efc42ae89addc9ee8be3ceb603ab Sadikbee2ai <sadik@bee2.ai> 1778500882 +0300	commit: tiny fix
